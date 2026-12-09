@@ -1,11 +1,11 @@
 <h1 align="center">⚡ Hi, I'm Ghanashyam Kodekandla ⚡</h1>
 
 <h3 align="center">
-  Computer Science Student • Full Stack Developer • Mobile App Developer
+Computer Science Student • Full Stack Developer • Mobile App Developer
 </h3>
 
 <p align="center">
-  <i>Technology, like magic, is limited only by imagination.</i>
+  <i>"Technology, like magic, is limited only by imagination."</i>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://herokuapp.com" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&size=24&duration=3000&pause=1000&color=D4A85F&center=true&vCenter=true&width=700&lines=Building+Magical+Digital+Experiences;Full+Stack+Developer+%7C+Cloud+Explorer;Turning+Ideas+Into+Reality+With+Code" />
 </p>
 
 ---
@@ -39,8 +39,8 @@
 # 🌌 Portfolio
 
 <p align="center">
-  <a href="https://netlify.app">
-    <img src="https://shields.io⚡_Visit_My_Portfolio-0B0B0F?style=for-the-badge&logo=vercel&logoColor=D4A85F" />
+  <a href="https://ghanashyam-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/⚡_Visit_My_Portfolio-0B0B0F?style=for-the-badge&logo=vercel&logoColor=D4A85F" />
   </a>
 </p>
 
@@ -49,20 +49,23 @@
 # 🪄 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://skillicons.dev" height="50" />
+  <a href="https://linkedin.com/in/ghanashyamkodekandla" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://twitter.com" target="_blank">
-    <img src="https://skillicons.dev" height="50" />
+
+  <a href="https://twitter.com/ghanashyam_26" target="_blank">
+    <img src="https://skillicons.dev/icons?i=twitter" height="50" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://skillicons.dev" height="50" />
+
+  <a href="https://instagram.com/ghanashyam_06" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" height="50" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://hackerrank.com" target="_blank">
-    <img src="https://worldvectorlogo.com" height="45" />
+
+  <a href="https://www.hackerrank.com/ghanashyam_06" target="_blank">
+    <img src="https://cdn.worldvectorlogo.com/logos/hackerrank.svg" height="45" />
   </a>
 </p>
 
@@ -71,64 +74,80 @@
 # ⚔️ Tech Arsenal
 
 ### 🧾 Languages
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons.dev/icons?i=c" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=java" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=python" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=r" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=javascript" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=html" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=css" />
 </p>
 
 ### 🌐 Frontend Development
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons.dev/icons?i=react" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=threejs" />
 </p>
 
 ### 🏛️ Backend & Databases
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons.dev/icons?i=nodejs" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=express" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=fastapi" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=postgresql" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=supabase" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=redis" />
 </p>
 
 ### ☁️ Cloud & DevOps
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons.dev/icons?i=aws" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=gcp" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=cloudflare" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=docker" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=jenkins" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase" />
 </p>
 
 ### 🛠️ Tools & Platforms
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons.dev/icons?i=git" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=github" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=figma" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=autocad" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=linux" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=mint" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=arduino" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=raspberrypi" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=postman" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=wordpress" />
 </p>
 
 ### 📱 Mobile App Development
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://reactnative.dev" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=react" /> &nbsp;
+  <img src="https://reactnative.dev/img/header_logo.svg" width="48" height="48" />
 </p>
 
 ### 🔮 AI / ML & Others
+
 <p align="left">
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://skillicons.dev" /> &nbsp;
-  <img src="https://worldvectorlogo.com" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" /> &nbsp;
+  <img src="https://skillicons.dev/icons?i=pytorch" /> &nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/unity-69.svg" width="48" height="48" />
 </p>
+
 <p align="left">
   <img src="https://shields.io" /> &nbsp;
   <img src="https://shields.io" />
@@ -151,7 +170,7 @@
 - Learned Google Cloud Platform (GCP) and deployment workflows
 - Improved mobile application performance and user experience
 
-### 🚀 CIE (Center for Innovation and Entrepreneurship) – MLRIT
+### 🚀 CIE (Center for Innovation and Entrepreneurship) - MLRIT
 **President** *(Previously Project Manager)*
 - Leading student innovation initiatives, entrepreneurship programs, and technical micro-project cohorts
 - Coordinating mentors, student projects, IEEE papers, and technical documentation
@@ -167,15 +186,15 @@
 # 📫 Owl Post
 
 - 📧 Email: **mayhsanahg@gmail.com**
-- 🌐 Portfolio: **https://netlify.app**
-- 💼 LinkedIn: **https://linkedin.com**
+- 🌐 Portfolio: **https://ghanashyam-portfolio.netlify.app/**
+- 💼 LinkedIn: **https://linkedin.com/in/ghanashyamkodekandla**
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com" />
+  <img src="https://komarev.com/ghpvc/?username=ghanashyam06&label=Profile+Views&color=D4A85F&style=for-the-badge" />
 </p>
 
-<p align="center">
-  <b>⚡ <i>Mischief Managed.</i> ⚡</b>
+<p align="center"><b>
+  ⚡ <i>“Mischief Managed.”</i> ⚡</b>
 </p>
