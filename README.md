@@ -129,6 +129,10 @@
   <img src="https://skillicons.dev" /> &nbsp;
   <img src="https://worldvectorlogo.com" width="48" height="48" />
 </p>
+<p align="left">
+  <img src="https://shields.io" /> &nbsp;
+  <img src="https://shields.io" />
+</p>
 
 ---
 
