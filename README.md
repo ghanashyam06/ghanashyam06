@@ -148,11 +148,6 @@ Computer Science Student • Full Stack Developer • Mobile App Developer
   <img src="https://cdn.worldvectorlogo.com/logos/unity-69.svg" width="48" height="48" />
 </p>
 
-<p align="left">
-  <img src="https://shields.io" /> &nbsp;
-  <img src="https://shields.io" />
-</p>
-
 ---
 
 # 🏆 Experience Highlights
